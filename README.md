@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi i'm hemanth 👋
 
 <!--
 **hemanth05-tech/hemanth05-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
